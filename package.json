@@ -1,0 +1,15 @@
+{
+  "name": "capstone-ecommerce-catalog",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm -w @capstone/frontend run dev",
+    "dev:all": "npm -w @capstone/frontend run dev & npm -w @capstone/backend run dev",
+    "build": "npm -w @capstone/frontend run build && npm -w @capstone/backend run build",
+    "start": "npm -w @capstone/backend run start"
+  }
+}
+
